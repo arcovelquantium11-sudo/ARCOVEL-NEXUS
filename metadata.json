@@ -1,0 +1,5 @@
+{
+  "name": "Arcovel (Deep Ledger)",
+  "description": "An AI-powered technical research platform that ingests scientific documents, extracts structured knowledge using Gemini, visualizes relationships, and synthesizes physics-compliant specifications.",
+  "requestFramePermissions": []
+}
